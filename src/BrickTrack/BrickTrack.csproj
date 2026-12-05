@@ -4,7 +4,7 @@
     <AssemblyName>BrickTrack</AssemblyName>
     <RootNamespace>BrickTrack</RootNamespace>
     <PackageId>BrickTrack</PackageId>
-    <VersionPrefix>0.1.0</VersionPrefix>
+    <VersionPrefix>0.3.0</VersionPrefix>
     <Title>BrickTrack .NET SDK</Title>
     <Authors>BrickTrack</Authors>
     <Company>BrickTrack</Company>

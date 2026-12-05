@@ -48,7 +48,7 @@ public sealed partial class BrickTrackClient
         CallAsync("get_product", parameters, options, cancellationToken);
 
     /// <summary>
-    /// Price history of any set number. Every price BrickTrack read for a set number on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A history of more than 5000 points is thinned evenly, keeping its first a…
+    /// Price history of any set number. Every price BrickTrack read for a set number on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A price the store gave in another currency than the marketplace's isn't p…
     /// </summary>
     /// <remarks><c>GET /history</c></remarks>
     /// <param name="parameters">Endpoint parameters.</param>
